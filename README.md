@@ -5,7 +5,7 @@ I'm working towards being a professional software engineer and full-stack develo
 strenghtening my programming skills and understanding of computer science as a whole.
 
 About Me:   
-•Currently a Computer Science student at the University of Lagos(UNILAG)   
+•Currently a Computer Science student at the University of Lagos (UNILAG)   
 •Working towards being a full stack developer   
 •Interested in problem solvng, software engineering and technology(especially when it comes to mobile phones and PCs).
 
