@@ -1,7 +1,7 @@
 👋 Hello, my name is Oluwatamilore Mabayoje
 
 💻 Future Software Engineer | Aspiring Full-Stack Developer
-___
+---
 
 I’m working towards being a professional software engineer and full-stack developer; strengthening my programming skills and understanding of computer science as a whole.   
 
