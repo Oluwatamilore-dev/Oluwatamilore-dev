@@ -7,7 +7,7 @@ strenghthening my programming skills and understanding of computer science as a 
 About Me:   
 •Currently a Computer Science student at the University of Lagos (UNILAG)   
 •Working towards being a full stack developer   
-•Interested in problem solvng, software engineering and technology(especially when it comes to mobile phones and PCs).
+•Interested in problem solving, software engineering and technology(especially when it comes to mobile phones and PCs).
 
 Currently Learning:   
 •C   
