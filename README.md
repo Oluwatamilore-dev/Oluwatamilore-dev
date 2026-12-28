@@ -1,13 +1,11 @@
 👋 Hello, my name is Oluwatamilore Mabayoje
 
 💻 Future Software Engineer | Aspiring Full-Stack Developer
-
 ___
 
 I’m working towards being a professional software engineer and full-stack developer; strengthening my programming skills and understanding of computer science as a whole.   
 
 🧑‍💻 About Me
-
 ---
 
 • 🎓 Currently a Computer Science student at the University of Lagos (UNILAG).   
@@ -15,7 +13,6 @@ I’m working towards being a professional software engineer and full-stack deve
 • 💡 Interested in problem solving, software engineering and technology (especially when it comes to mobile phones and PCs).   
 
 📚 Currently Learning
-
 ---
 
 • C   
@@ -24,7 +21,6 @@ I’m working towards being a professional software engineer and full-stack deve
 • JavaScript    
 
 🛠️ Development Tools
-
 ---
 
 • Visual Studio Code   
@@ -32,7 +28,6 @@ I’m working towards being a professional software engineer and full-stack deve
 • GitHub   
 
 🎯 What I am Working On
-
 ---
 
 • Strengthening my programming fundamentals.   
@@ -41,13 +36,11 @@ I’m working towards being a professional software engineer and full-stack deve
 • Developing my understanding of full-stack development.   
 
 🚧 Projects
-
 ---
 
 My projects will be showcased here as I continue learning and practising.   
 
 📫 Connect With Me
-
 ---
 
 • 🔗 GitHub: [@Oluwatamilore-dev](https://github.com/Oluwatamilore-dev)   
