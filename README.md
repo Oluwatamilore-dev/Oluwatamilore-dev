@@ -8,7 +8,7 @@ I’m working towards being a professional software engineer and full-stack deve
 
 🧑‍💻 About Me
 
-⸻
+---
 
 • 🎓 Currently a Computer Science student at the University of Lagos (UNILAG).
 • 🚀 Working towards being a full-stack developer.
@@ -16,7 +16,7 @@ I’m working towards being a professional software engineer and full-stack deve
 
 📚 Currently Learning
 
-⸻
+---
 
 • C
 • Git & GitHub
@@ -25,7 +25,7 @@ I’m working towards being a professional software engineer and full-stack deve
 
 🛠️ Development Tools
 
-⸻
+---
 
 • Visual Studio Code
 • Git
@@ -33,7 +33,7 @@ I’m working towards being a professional software engineer and full-stack deve
 
 🎯 What I am Working On
 
-⸻
+---
 
 • Strengthening my programming fundamentals.
 • Learning to write clean, maintainable code.
@@ -42,13 +42,13 @@ I’m working towards being a professional software engineer and full-stack deve
 
 🚧 Projects
 
-⸻
+---
 
 My projects will be showcased here as I continue learning and practising.
 
 📫 Connect With Me
 
-⸻
+---
 
-• 🔗 GitHub: @Oluwatamilore-dev
-• 💼 LinkedIn: Oluwatamilore Mabayoje
+• 🔗 GitHub: [@Oluwatamilore-dev](https://github.com/Oluwatamilore-dev)
+• 💼 LinkedIn: [Oluwatamilore Mabayoje](https://www.linkedin.com/in/oluwatamilore-mabayoje)
