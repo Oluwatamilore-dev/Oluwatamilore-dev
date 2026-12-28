@@ -27,7 +27,7 @@ What I am Working On:
 •Developing my understanding of full-stack development.
 
 Projects:   
-My projects will be showcased here as I continue learming and practicing
+My projects will be showcased here as I continue learming and practising
 
 Connect With Me   
 •GitHub: [@Oluwatamilore-dev](https://github.com/Oluwatamilore-dev)   
